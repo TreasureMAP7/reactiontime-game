@@ -1,0 +1,174 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  font-family: "Quicksand";
+  border: none;
+  background: none;
+  user-select: none;
+}
+
+:root {
+  --dont: #f06e6e;
+  --do: #6ef086;
+  --modal-background: #f2f7ff;
+  --container-background: #849bf6;
+  --button: #0b409c;
+  --button-secondary: #306acf;
+}
+
+.screen {
+  background-color: var(--dont);
+  position: absolute;
+  width: 100vw;
+  height: 100vh;
+}
+
+.start-container {
+  display: flex;
+  position: fixed;
+  top: 0;
+  left: 0;
+  justify-content: center;
+  align-items: center;
+  width: 100vw;
+  height: 100vh;
+  opacity: 1;
+  pointer-events: auto;
+  transition: opacity 0.2s ease;
+  background-color: var(--container-background);
+}
+
+.start-modal {
+  display: flex;
+  flex-direction: column;
+  width: 500px;
+  margin: 20px;
+  /* height: 200px; */
+  background-color: var(--modal-background);
+  padding: 10px 20px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 20px;
+  gap: 10px;
+}
+
+.start-modal h1 {
+  font-weight: 800;
+  font-size: 2rem;
+  text-align: center;
+}
+
+.start-modal p {
+  font-size: 1.1rem;
+  font-weight: 500;
+  text-align: center;
+}
+
+.start-modal button {
+  color: var(--modal-background);
+  font-weight: 700;
+  font-size: 2rem;
+  padding: 5px 10px;
+  border-radius: 5px;
+  background-color: var(--button);
+  transition: all 0.2s ease;
+  margin-top: 20px;
+}
+
+.start-modal button:hover {
+  background-color: var(--button-secondary);
+}
+
+.score-container {
+  opacity: 0;
+  position: fixed;
+  top: 10px;
+  right: 10px;
+  transition: opacity 0.2s ease;
+}
+
+.score-container .score {
+  background-color: var(--modal-background);
+  width: 100px;
+  height: 100px;
+  border-radius: 10px;
+}
+
+.score-container .score p {
+  font-size: 3rem;
+  font-weight: 700;
+  text-align: center;
+  line-height: 100px;
+}
+
+.over-container {
+  display: flex;
+  position: fixed;
+  top: 0;
+  left: 0;
+  justify-content: center;
+  align-items: center;
+  width: 100vw;
+  height: 100vh;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease;
+  background-color: var(--container-background);
+}
+
+.over-modal {
+  display: flex;
+  flex-direction: column;
+  width: 500px;
+  margin: 20px;
+  /* height: 200px; */
+  background-color: var(--modal-background);
+  padding: 10px 20px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 20px;
+  gap: 10px;
+}
+
+.over-modal h1 {
+  font-weight: 800;
+  font-size: 2rem;
+  text-align: center;
+}
+
+.over-modal p {
+  font-size: 1.1rem;
+  font-weight: 500;
+  text-align: center;
+}
+
+.over-modal button {
+  color: var(--modal-background);
+  font-weight: 700;
+  font-size: 2rem;
+  padding: 5px 10px;
+  border-radius: 5px;
+  background-color: var(--button);
+  transition: all 0.2s ease;
+  margin-top: 20px;
+}
+
+.over-modal button:hover {
+  background-color: var(--button-secondary);
+}
+
+.green {
+  background-color: var(--do);
+}
+
+.show {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.hide {
+  opacity: 0;
+  pointer-events: none;
+}

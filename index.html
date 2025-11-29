@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reaction Time Game</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="screen" id="screen"></div>
+    <div class="score-container" id="score">
+      <div class="score">
+        <p id="counter">0</p>
+      </div>
+    </div>
+    <div class="start-container" id="start">
+      <div class="start-modal">
+        <h1>Time Reaction Test</h1>
+        <p>Click when the screen immediately turns green to score</p>
+        <button id="start-btn">Play</button>
+      </div>
+    </div>
+    <div class="over-container" id="over">
+      <div class="over-modal">
+        <h1>Your score is: <span id="final"></span></h1>
+        <p>Your best score is: <span id="best"></span></p>
+        <p><i><span id="message"></span></i></p>
+        <button id="retry-btn">Retry</button>
+      </div>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>
